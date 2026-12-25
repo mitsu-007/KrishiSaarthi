@@ -1,0 +1,6 @@
+{
+  "name": "KrishiSaarthi",
+  "description": "Smart crop recommendation platform for Indian farmers, tailored for land area, location, state, district, and agricultural season.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
